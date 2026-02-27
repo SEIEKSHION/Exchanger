@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+database:
+  url: "postgresql://exchanger_user:exchanger_pass@db:5432/exchanger_db"
+  max_connections: 25
+
+redis:
+  addr: "redis:6379"
+  password: ""
+  db: 0
+  pool_size: 10
+
+external_api:
+  base_url: "https://api.exchangerate.host/"
+  key: ""
+
+logging:
+  level: "info"
+
+cache:
+  expiration_minutes: 60
